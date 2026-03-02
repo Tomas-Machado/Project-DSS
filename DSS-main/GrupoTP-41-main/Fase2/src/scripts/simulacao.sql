@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS Simulacao;
+
+CREATE USER IF NOT EXISTS 'grupo41'@'localhost'
+IDENTIFIED BY 'Grupo41Pass';
+
+GRANT ALL PRIVILEGES ON Simulacao.* TO 'grupo41'@'localhost';
+
+FLUSH PRIVILEGES;

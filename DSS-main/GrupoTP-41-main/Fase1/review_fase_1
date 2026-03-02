@@ -1,0 +1,3 @@
+No domínio, o ID pode estar ligado a coisas de tipo diferente. Passos em que o sistema não está envolvido não são relevantes para o modelar, por exemplo o “Funcionário pega no Pedido”. Considerem se algumas coisas não são use-cases, por exemplo os pagamentos e autenticações. 
+O “Remover item ao pedido” faz pouco sentido - o fluxo alternativo é em caso de bug? E o passo 2 é relevante? Aqui modelamos interações entre pessoa e sistema, não os bugs, isso é detalhe de implementação de código. O fluxo alternativo 8 no “Regista pedido” não me faz sentido. 
+Difícil ler prints de tabelas cheias de cores. Para a próxima incluam o excel e .vpp no repositório.
